@@ -35,6 +35,7 @@ $u = current_user();
                 ['reservations.php','bi-bookmark','Reservations','*'],
                 ['audit.php','bi-clock-history','Audit Log','ADMIN,LIBRARIAN'],
                 ['reports.php','bi-file-earmark-bar-graph','Reports','ADMIN,LIBRARIAN'],
+                ['sql_console.php','bi-terminal','SQL Console','ADMIN'],
                 ['concepts.php','bi-mortarboard','DBMS Concepts','ADMIN'],
                 ['views_demo.php','bi-eye','Views Demo','ADMIN'],
                 ['roles.php','bi-shield-lock','Roles & Access','ADMIN'],
