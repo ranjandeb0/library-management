@@ -15,6 +15,7 @@ $BLOCKED = ['DROP','TRUNCATE','DELETE','UPDATE','INSERT','ALTER','CREATE','GRANT
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $sql     = trim($_POST['sql'] ?? '');
+    $sql     = rtrim($sql, "; \t\n\r");   // Oracle OCI does not accept a trailing semicolon
     $confirm = !empty($_POST['confirm_dml']);
 
     // Detect DML (non-SELECT)
